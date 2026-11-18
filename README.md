@@ -2,6 +2,8 @@
 
 A native macOS app (SwiftUI + Metal) that renders a guitar fretboard and shows any scale, mode or chord/inversion on it.
 
+![GuitarX showing C major across the whole neck, coloured by chord tone, with scale tones, position selector and diatonic seventh chords below](docs/screenshot.jpg)
+
 ## Download
 
 Get the latest version from [Releases](https://github.com/lydianb79/GuitarX/releases/latest):
