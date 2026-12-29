@@ -6,12 +6,12 @@ A native macOS app (SwiftUI + Metal) that renders a guitar fretboard and shows a
 
 ## Download
 
-Get the latest version from [Releases](https://github.com/lydianb79/GuitarX/releases/latest):
+Get the latest version from [Releases](https://github.com/lydianb79/GuitarMasterX/releases/latest):
 
 | Your Mac | Download |
 |---|---|
-| Apple Silicon (M1, M2, M3, M4 …) | [GuitarX-arm64.zip](https://github.com/lydianb79/GuitarX/releases/latest/download/GuitarX-arm64.zip) |
-| Intel | [GuitarX-x86_64.zip](https://github.com/lydianb79/GuitarX/releases/latest/download/GuitarX-x86_64.zip) |
+| Apple Silicon (M1, M2, M3, M4 …) | [GuitarX-arm64.zip](https://github.com/lydianb79/GuitarMasterX/releases/latest/download/GuitarX-arm64.zip) |
+| Intel | [GuitarX-x86_64.zip](https://github.com/lydianb79/GuitarMasterX/releases/latest/download/GuitarX-x86_64.zip) |
 
 Not sure which one you need? Open the Apple menu → **About This Mac**. "Chip: Apple M…" means Apple Silicon; "Processor: Intel…" means Intel.
 
@@ -24,8 +24,8 @@ Requires **macOS 14 (Sonoma)** or later.
 Requires macOS 14+ and Xcode 15+ (or the Xcode Command Line Tools).
 
 ```bash
-git clone https://github.com/lydianb79/GuitarX.git
-cd GuitarX
+git clone https://github.com/lydianb79/GuitarMasterX.git
+cd GuitarMasterX
 ./build-app.sh            # builds build/GuitarX.app for this Mac's architecture
 open build/GuitarX.app
 ```
