@@ -17,7 +17,7 @@ Not sure which one you need? Open the Apple menu → **About This Mac**. "Chip: 
 
 Requires **macOS 14 (Sonoma)** or later.
 
-**First launch:** the app isn't signed with an Apple Developer ID, so macOS warns you the first time. Unzip it, move **GuitarX** to Applications, then **right-click the app → Open** and confirm. After that it opens normally.
+**Install:** unzip it, move **GuitarX** to Applications and open it. The app is signed with an Apple Developer ID and notarized by Apple; the first time, macOS asks you to confirm opening an app downloaded from the internet.
 
 ## Build from source
 
