@@ -8,16 +8,16 @@ A native macOS app (SwiftUI + Metal) that renders a guitar fretboard and shows a
 
 Get the latest version from [Releases](https://github.com/lydianb79/GuitarMasterX/releases/latest):
 
-| Your Mac | Download |
-|---|---|
-| Apple Silicon (M1, M2, M3, M4 …) | [GuitarX-arm64.zip](https://github.com/lydianb79/GuitarMasterX/releases/latest/download/GuitarX-arm64.zip) |
-| Intel | [GuitarX-x86_64.zip](https://github.com/lydianb79/GuitarMasterX/releases/latest/download/GuitarX-x86_64.zip) |
+| Your Mac | Disk image | Zip |
+|---|---|---|
+| Apple Silicon (M1, M2, M3, M4 …) | [GuitarX-arm64.dmg](https://github.com/lydianb79/GuitarMasterX/releases/latest/download/GuitarX-arm64.dmg) | [GuitarX-arm64.zip](https://github.com/lydianb79/GuitarMasterX/releases/latest/download/GuitarX-arm64.zip) |
+| Intel | [GuitarX-x86_64.dmg](https://github.com/lydianb79/GuitarMasterX/releases/latest/download/GuitarX-x86_64.dmg) | [GuitarX-x86_64.zip](https://github.com/lydianb79/GuitarMasterX/releases/latest/download/GuitarX-x86_64.zip) |
 
 Not sure which one you need? Open the Apple menu → **About This Mac**. "Chip: Apple M…" means Apple Silicon; "Processor: Intel…" means Intel.
 
 Requires **macOS 14 (Sonoma)** or later.
 
-**Install:** unzip it, move **GuitarX** to Applications and open it. The app is signed with an Apple Developer ID and notarized by Apple; the first time, macOS asks you to confirm opening an app downloaded from the internet.
+**Install:** open the disk image and drag **GuitarX** to Applications, or unzip the zip and move the app there yourself. Both contain the same app. The app is signed with an Apple Developer ID and notarized by Apple; the first time, macOS asks you to confirm opening an app downloaded from the internet.
 
 ## Build from source
 
