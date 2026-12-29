@@ -1,7 +1,7 @@
 #!/bin/bash
 # Builds GuitarX for Apple Silicon and Intel, signs both with a Developer ID, notarizes and staples them.
 #
-#   ./release.sh 1.0.1        → build/release-1.0.1/GuitarX-arm64.zip and GuitarX-x86_64.zip
+#   ./release.sh 1.0.1        → build/release-1.0.1/GuitarX-{arm64,x86_64}.{zip,dmg}
 #
 # Needs a "Developer ID Application" certificate (override with SIGN_ID=...) and a notarytool
 # keychain profile (default "notary", override with NOTARY_PROFILE=...), created once with:
@@ -94,5 +94,8 @@ PLIST
 done
 
 rm -rf "$ICONSET" "$OUT/icon_1024.png" "$OUT/AppIcon.icns"
+
+SIGN_ID="$SIGN_ID" NOTARY_PROFILE="$NOTARY_PROFILE" ./make-dmg.sh "$VERSION"
+
 echo "✓ Notarized apps for GuitarX $VERSION (build $BUILD_NUMBER):"
-shasum -a 256 "$OUT"/*.zip
+shasum -a 256 "$OUT"/*.zip "$OUT"/*.dmg
